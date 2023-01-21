@@ -4,3 +4,4 @@
 4. [Classes And Objects](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/what-is-Classes-and-Objects%3F)
 5. [Scope And Shadowing](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/what-is-Scope-And-Shadowing-in-oop%3F)
 6. [Member Variables, Functions And Constructors](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/what-is-Member-Variables---Functions-And-Constructors%3F)
+7. [Setters and Getters With Singleton](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/What-is-Setters-And-Getters%3F-by-using-Singleton-class.)

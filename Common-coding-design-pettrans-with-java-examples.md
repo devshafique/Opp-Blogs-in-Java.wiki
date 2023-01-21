@@ -68,20 +68,64 @@ public class WeatherStation {
 
 The factory pattern is a design pattern that creates objects without specifying the exact class of object that will be created. This is useful in situations where a class needs to create objects of different classes, but the exact class is not known until runtime.
 
-An example of a factory pattern in Java would be a class that creates different types of vehicles. We want to create different types of vehicles (such as cars and trucks), but we don't want to specify the exact class until runtime.
+The Factory Design Pattern is a creational design pattern that provides an interface for creating objects in a super class, but allows subclasses to alter the type of objects that will be created.
 
-```Java 
-public class VehicleFactory {
-    public static Vehicle createVehicle(String type) {
-        switch (type) {
-            case "car":
-                return new Car();
-            case "truck":
-                return new Truck();
-            default:
-                throw new IllegalArgumentException("Invalid vehicle type");
-        }
-    }
-``` 
+Here's an example of the factory pattern in Java:
+```Java
+interface Shape {
+   void draw();
+}
+
+class Rectangle implements Shape {
+   public void draw() {
+      System.out.println("Inside Rectangle::draw() method.");
+   }
+}
+
+class Square implements Shape {
+   public void draw() {
+      System.out.println("Inside Square::draw() method.");
+   }
+}
+
+class Circle implements Shape {
+   public void draw() {
+      System.out.println("Inside Circle::draw() method.");
+   }
+}
+
+class ShapeFactory {
+   public Shape getShape(String shapeType){
+      if(shapeType == null){
+         return null;
+      }		
+      if(shapeType.equalsIgnoreCase("CIRCLE")){
+         return new Circle();
+      } else if(shapeType.equalsIgnoreCase("RECTANGLE")){
+         return new Rectangle();
+      } else if(shapeType.equalsIgnoreCase("SQUARE")){
+         return new Square();
+      }
+      return null;
+   }
+}
+
+class FactoryPatternDemo {
+   public static void main(String[] args) {
+      ShapeFactory shapeFactory = new ShapeFactory();
+      Shape shape1 = shapeFactory.getShape("CIRCLE");
+      shape1.draw();
+      Shape shape2 = shapeFactory.getShape("RECTANGLE");
+      shape2.draw();
+      Shape shape3 = shapeFactory.getShape("SQUARE");
+      shape3.draw();
+   }
+}
+
+```
+
+In this example, the ShapeFactory class is the factory class that creates objects of different Shape classes (i.e. Rectangle, Square and Circle) based on the input provided. The getShape method takes a string input and returns an object of the corresponding class. The FactoryPatternDemo class is the client class that uses the factory class to create objects of different classes.
+
+This pattern is useful in situations where a class cannot anticipate the type of objects it must create, or when a class wants its subclasses to specify the objects it creates.
 
 These are just a few examples of common coding design patterns in Java. By understanding and applying these patterns, developers can write better, more efficient code and solve common software development problems with ease.

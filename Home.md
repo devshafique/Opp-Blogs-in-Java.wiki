@@ -58,3 +58,9 @@ class Main {
 }
 
 ```
+
+In this example, we have a simple model that stores an integer value. The view is represented by an anonymous class that implements the View interface and simply prints out the current value of the model when updateView() is called. The controller is responsible for updating the model and calling updateView() on the view when the user requests to increment or decrement the value.
+
+It's important to note that this is a very simple example and in practice, it could be more complex with multiple views, models and controllers.
+
+In summary, MVC is a powerful design pattern that allows for separation of concerns and easy maintenance of code. It's widely used in many programming languages, including Java. It's easy to understand and implement, and it's a great way to structure your codebase.

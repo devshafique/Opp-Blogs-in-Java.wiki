@@ -4,6 +4,7 @@ MVC consists of three main components: the model, the view, and the controller. 
 
 Here is a simple example of an MVC pattern implemented in Java:
 
+```Java
 class Model {
     private int value;
 
@@ -15,3 +16,45 @@ class Model {
         this.value = value;
     }
 }
+
+interface View {
+    void updateView();
+}
+
+class Controller {
+    private Model model;
+    private View view;
+
+    public Controller(Model model, View view) {
+        this.model = model;
+        this.view = view;
+    }
+
+    public void incrementValue() {
+        model.setValue(model.getValue() + 1);
+        view.updateView();
+    }
+
+    public void decrementValue() {
+        model.setValue(model.getValue() - 1);
+        view.updateView();
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Model model = new Model();
+        View view = new View() {
+            public void updateView() {
+                System.out.println("Value: " + model.getValue());
+            }
+        };
+        Controller controller = new Controller(model, view);
+
+        controller.incrementValue(); // Prints "Value: 1"
+        controller.incrementValue(); // Prints "Value: 2"
+        controller.decrementValue(); // Prints "Value: 1"
+    }
+}
+
+```

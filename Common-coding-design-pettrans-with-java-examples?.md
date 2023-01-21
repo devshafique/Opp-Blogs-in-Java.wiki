@@ -20,3 +20,7 @@ public class DatabaseConnection {
     }
 }
 ```
+
+2.	Observer Pattern
+        The observer pattern is a design pattern that allows objects to be notified when the state of another object changes. This is useful in situations where multiple objects need to be updated when a change occurs in another object.
+        An example of an observer pattern in Java would be a class that represents a weather station. We want multiple objects (such as weather apps) to be notified when the temperature or humidity changes.

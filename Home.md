@@ -3,7 +3,7 @@ Model-View-Controller (MVC) is a design pattern that separates the representatio
 MVC consists of three main components: the model, the view, and the controller. The model represents the data and the business logic of the application. The view represents the user interface, and the controller handles user input and updates the model and view accordingly.
 
 Here is a simple example of an MVC pattern implemented in Java:
-class Model {
+`class Model {
     private int value;
 
     public int getValue() {
@@ -54,3 +54,4 @@ class Main {
         controller.decrementValue(); // Prints "Value: 1"
     }
 }
+`

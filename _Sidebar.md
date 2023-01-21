@@ -1,3 +1,1 @@
-First blog
-
-https://github.com/devshafique/Opp-Blogs/wiki/Common-coding-design-pettrans-with-java-examples
+[Common Coding Design Patterns](https://github.com/devshafique/Opp-Blogs/wiki/Common-coding-design-pettrans-with-java-examples)

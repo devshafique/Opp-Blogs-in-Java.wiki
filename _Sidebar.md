@@ -3,3 +3,4 @@
 3. [What is MVC with Java example](https://github.com/devshafique/Opp-Blogs/wiki/What-is-MVC%3F-a-simple-example-in-Java)
 4. [Classes And Objects](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/what-is-Classes-and-Objects%3F)
 5. [Scope And Shadowing](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/what-is-Scope-And-Shadowing-in-oop%3F)
+6. [Member Variables, Functions And Constructors](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/what-is-Member-Variables---Functions-And-Constructors%3F)

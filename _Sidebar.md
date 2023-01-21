@@ -1,2 +1,3 @@
-1. [Common Coding Design Patterns](https://github.com/devshafique/Opp-Blogs/wiki/Common-coding-design-pettrans-with-java-examples)
-2. [What is MVC with Java example](https://github.com/devshafique/Opp-Blogs/wiki/What-is-MVC%3F-a-simple-example-in-Java)
+1. [What is OOP? ](https://github.com/devshafique/Opp-Blogs-in-Java/wiki/What-is-OOP-with-Java-Example%3F)
+2. [Common Coding Design Patterns](https://github.com/devshafique/Opp-Blogs/wiki/Common-coding-design-pettrans-with-java-examples)
+3. [What is MVC with Java example](https://github.com/devshafique/Opp-Blogs/wiki/What-is-MVC%3F-a-simple-example-in-Java)
